@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+
+    <title>À Propos du Développeur - MHD-DESIGN | REEN Ndoffane</title>
+
+    <!-- METADONNÉES ESSENTIELLES -->
+    <meta name="description" content="Découvrez MHD-DESIGN, le développeur derrière le site web du REEN Ndoffane. Contactez-moi pour vos projets de création de sites web.">
+    <meta name="keywords" content="MHD-DESIGN, développeur web REEN Ndoffane, création site web associatif, contact développeur">
+    <meta name="author" content="MHD-DESIGN">
+    <link rel="canonical" href="https://www.reenndoffane.com/developpeur.html">
+
+    <!-- OPEN GRAPH / FACEBOOK -->
+    <meta property="og:type" content="profile">
+    <meta property="og:url" content="https://www.reenndoffane.com/developpeur.html">
+    <meta property="og:title" content="MHD-DESIGN - Conception du Site REEN Ndoffane">
+    <meta property="og:description" content="Le site du REEN Ndoffane a été conçu avec passion par MHD-DESIGN. Contactez-moi via WhatsApp ou email.">
+    <meta property="og:image" content="https://www.reenndoffane.com/og-mhd-design-1200x630.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="REEN Ndoffane">
+
+    <!-- TWITTER CARD -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://www.reenndoffane.com/developpeur.html">
+    <meta name="twitter:title" content="MHD-DESIGN | Créateur du Site REEN Ndoffane">
+    <meta name="twitter:description" content="Développement web passionné. Contact : mouhamedrassoultoure530@gmail.com, WhatsApp +221781605818 / +212640200355.">
+    <meta name="twitter:image" content="https://www.reenndoffane.com/twitter-mhd-design-1024x512.png">
+
+    <!-- FAVICONS & THEME COLOR -->
+    <link rel="icon" href="favicon-reen.ico" sizes="any">
+    <link rel="apple-touch-icon" href="apple-touch-icon-reen-180x180.png">
+    <meta name="theme-color" content="#047857">
+
+    <!-- PRÉCONNEXION AUX DOMAINES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+
+    <!-- POLICES GOOGLE -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&family=Syne:wght@700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&family=Syne:wght@700&display=swap"></noscript>
+
+    <!-- FEUILLE DE STYLE PRINCIPALE -->
+    <link rel="stylesheet" href="style-reen.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'"/>
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"></noscript>
+
+    <style>
+        .developer-profile {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 1.5rem;
+        }
+        .developer-profile__image {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            box-shadow: 0 8px 32px rgba(16,185,129,0.18);
+            border: 4px solid #10b981;
+            margin-bottom: 1rem;
+        }
+        .developer-profile__name {
+            font-size: 2.2rem;
+            font-family: 'Syne', 'Poppins', Arial, sans-serif;
+            color: #047857;
+            margin-bottom: 0.3rem;
+        }
+        .developer-profile__tagline {
+            font-size: 1.1rem;
+            color: #10b981;
+            font-weight: 600;
+            margin-bottom: 1.2rem;
+        }
+        .developer-profile__bio {
+            font-size: 1.15rem;
+            max-width: 600px;
+            margin: 0 auto 1.5rem auto;
+            line-height: 1.7;
+        }
+        .developer-skills__list {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.7rem;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+        }
+        .developer-skills__item {
+            background: #e6f9ee;
+            color: #047857;
+            padding: 0.4em 1em;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 500;
+        }
+        .developer-contact-links {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.7rem;
+        }
+        .developer-contact-links a {
+            color: #047857;
+            font-size: 1.1rem;
+            text-decoration: none;
+        }
+        .developer-contact-links a:hover {
+            text-decoration: underline;
+            color: #10b981;
+        }
+        .developer-contact-links .fab.fa-whatsapp {
+            color: #25D366;
+        }
+        @media (max-width: 600px) {
+            .developer-profile__image { width: 120px; height: 120px; }
+            .developer-profile__name { font-size: 1.3rem; }
+            .developer-profile__bio { font-size: 1rem; }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- LIEN D'ÉVITEMENT -->
+    <a href="#main-content" class="skip-link">Passer au contenu principal</a>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container site-header__container">
+            <a href="index.html" class="site-header__logo logo" aria-label="REEN Ndoffane, Page d'accueil">
+                <img src="logo-reen-header.png" alt="Logo du REEN Ndoffane" width="50" height="50">
+                <div class="logo__text-wrapper">
+                    <span class="logo__name">REEN</span>
+                    <span class="logo__tagline">Rassemblement des Élèves et Étudiants de Ndoffane</span>
+                </div>
+            </a>
+            <button class="site-header__nav-toggle nav-toggle js-nav-toggle" type="button" aria-label="Ouvrir le menu de navigation" aria-expanded="false" aria-controls="main-navigation-reen">
+                <span class="nav-toggle__icon" aria-hidden="true">
+                    <span style="display:block;width:28px;height:3px;background:#fff;margin:5px 0;border-radius:2px;"></span>
+                    <span style="display:block;width:28px;height:3px;background:#fff;margin:5px 0;border-radius:2px;"></span>
+                    <span style="display:block;width:28px;height:3px;background:#fff;margin:5px 0;border-radius:2px;"></span>
+                </span>
+            </button>
+            <!-- ...existing code... -->
+<!-- ...existing code... -->
+<nav class="site-header__navigation main-navigation" id="main-navigation-reen" aria-label="Navigation principale du site REEN Ndoffane">
+    <ul class="main-navigation__list">
+        <li class="main-navigation__item"><a href="index.html#hero-reen" class="main-navigation__link">Accueil</a></li>
+        <li class="main-navigation__item"><a href="index.html#about-reen" class="main-navigation__link">Le REEN</a></li>
+        <li class="main-navigation__item"><a href="index.html#actions-reen" class="main-navigation__link">Nos Actions</a></li>
+        <li class="main-navigation__item"><a href="actualites.html" class="main-navigation__link">Actualités</a></li>
+        <li class="main-navigation__item"><a href="equipe.html" class="main-navigation__link">L'Équipe</a></li>
+
+        <li class="main-navigation__item"><a href="index.html#contact-reen" class="main-navigation__link cta cta--nav">Contact</a></li>
+    </ul>
+</nav>
+<!-- ...existing code... -->
+<!-- ...existing code... -->
+        </div>
+    </header>
+
+    <!-- CONTENU PRINCIPAL -->
+    <main id="main-content" class="site-content">
+
+        <!-- SECTION TITRE DE LA PAGE DÉVELOPPEUR -->
+        <section class="section section--page-title bg-primary-50">
+            <div class="container text-center">
+                <h1 class="page-title__heading">À Propos du Développeur</h1>
+                <p class="page-title__subheading">Le site web du REEN Ndoffane a été conçu et développé avec passion par :</p>
+            </div>
+        </section>
+
+        <!-- SECTION PROFIL DU DÉVELOPPEUR -->
+        <section id="developer-info" class="section animate-on-scroll">
+            <div class="container">
+                <article class="developer-profile">
+                    <img src="developpeur.jpg" alt="Photo du développeur MHD-DESIGN" class="developer-profile__image">
+                    <header>
+                        <h2 class="developer-profile__name">MHD-DESIGN</h2>
+                        <p class="developer-profile__tagline">
+                            Créateur de solutions web <span style="font-size:1.3em;">🚀</span>
+                        </p>
+                    </header>
+                    <p class="developer-profile__bio">
+                        <strong>Hello !</strong> Je suis <b>MHD-DESIGN</b>, passionné par le web, le design et l’innovation numérique.<br>
+                        J’aide les associations, entrepreneurs et étudiants à <mark>briller sur Internet</mark> avec des sites modernes, rapides et accessibles.<br>
+                        <span style="color:#10b981;">Ce site du REEN Ndoffane</span> a été conçu avec ❤️ pour soutenir la jeunesse et l’excellence de notre localité.<br>
+                        <span style="font-size:1.1em;">Tu as une idée ? Un projet ? Discutons-en !</span>
+                    </p>
+                    <div class="developer-skills">
+                        <h3 class="section__subtitle text-center" style="font-size:1.1rem;margin-bottom:1rem;color:#047857;">Mes super-pouvoirs :</h3>
+                        <ul class="developer-skills__list">
+                            <li class="developer-skills__item">HTML5</li>
+                            <li class="developer-skills__item">CSS3 &amp; Dégradés</li>
+                            <li class="developer-skills__item">JavaScript</li>
+                            <li class="developer-skills__item">Responsive Design</li>
+                            <li class="developer-skills__item">Accessibilité</li>
+                            <li class="developer-skills__item">SEO</li>
+                            <li class="developer-skills__item">WordPress</li>
+                        </ul>
+                    </div>
+                    <div class="developer-contact" style="margin-top:2rem;">
+                        <h3 class="section__subtitle text-center" style="font-size:1.1rem;margin-bottom:1rem;color:#047857;">Contacte-moi :</h3>
+                        <div class="developer-contact-links">
+                            <a href="mailto:mouhamedrassoultoure530@gmail.com">
+                                <i class="fas fa-envelope fa-fw" aria-hidden="true"></i> mouhamedrassoultoure530@gmail.com
+                            </a>
+                            <a href="https://wa.me/221781605818" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-whatsapp fa-fw" aria-hidden="true"></i> WhatsApp Sénégal : +221 78 160 58 18
+                            </a>
+                            <a href="https://wa.me/212640200355" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-whatsapp fa-fw" aria-hidden="true"></i> WhatsApp Maroc : +212 640 200 355
+                            </a>
+                        </div>
+                    </div>
+                    <div style="margin-top:2.5rem;">
+                        <span style="font-size:1.2em;color:#10b981;">Merci pour ta visite et vive le REEN !</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="site-footer__main">
+                <div class="footer-col footer-col--about">
+                    <a href="index.html" class="footer-logo logo" aria-label="REEN Ndoffane, Page d'accueil">
+                        <img src="logo-reen-footer.png" alt="Logo du REEN Ndoffane" width="60" height="60">
+                        <div class="logo__text-wrapper">
+                            <span class="logo__name">REEN</span>
+                            <span class="logo__tagline">Ndoffane notre fierté, l'Excellence notre credo.</span>
+                        </div>
+                    </a>
+                    <p class="footer-col__text">Solidarité - Excellence - Engagement. Ensemble pour la jeunesse de Ndoffane.</p>
+                </div>
+                <div class="footer-col footer-col--links">
+                    <h4 class="footer-col__title">Navigation Rapide</h4>
+                    <ul class="footer-links-list">
+                        <li><a href="index.html#about-reen">Le REEN</a></li>
+                        <li><a href="index.html#actions-reen">Nos Actions</a></li>
+                        <li><a href="actualites.html">Actualités</a></li>
+                        <li><a href="equipe.html">L'Équipe</a></li>
+                        <li><a href="index.html#join-reen">Adhésion</a></li>
+                        <li><a href="index.html#faq-reen">FAQ</a></li>
+                        <li><a href="developpeur.html">À propos du développeur</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col footer-col--contact">
+                    <h4 class="footer-col__title">Restons en Contact</h4>
+                    <ul class="social-links social-links--footer icon-only">
+                        <li><a href="https://www.facebook.com/reenndoffaneofficiel" aria-label="Suivez REEN Ndoffane sur Facebook" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f fa-fw" aria-hidden="true"></i></a></li>
+                        <li><a href="https://twitter.com/REEN_Ndoffane" aria-label="Suivez REEN Ndoffane sur Twitter" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter fa-fw" aria-hidden="true"></i></a></li>
+                        <li><a href="https://chat.whatsapp.com/VOTRE_LIEN_GROUPE_WHATSAPP_REEN" aria-label="Rejoignez notre groupe WhatsApp" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp fa-fw" aria-hidden="true"></i></a></li>
+                    </ul>
+                    <p><a href="mailto:contact@reenndoffane.com" class="footer-email-link"><i class="fas fa-envelope fa-fw" aria-hidden="true"></i> contact@reenndoffane.com</a></p>
+                </div>
+            </div>
+            <div class="site-footer__bottom">
+                <p>&copy; <time datetime="2024">2024</time> REEN. Ndoffane notre fierté, l'Excellence notre credo.</p>
+                <p>Conçu et développé avec <i class="fas fa-heart" style="color: #10b981; vertical-align: middle;"></i> par <a href="developpeur.html" class="footer-developer-link">MHD-DESIGN</a>. <a href="#" class="back-to-top-link">Retour en haut <i class="fas fa-arrow-up" aria-hidden="true"></i></a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPT JS -->
+    <script src="script-reen.js" defer></script>
+</body>
+</html>
